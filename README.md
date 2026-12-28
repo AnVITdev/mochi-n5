@@ -56,6 +56,10 @@ Bạn có thể sửa đáp án trước khi nộp. Đồng hồ của đề thi
 
 Bạn có thể học và luyện theo **6 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
 
+**Đã tải Qwen?** Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → Gọi gia sư → Qwen. Chọn tệp `qwen2.5-1.5b-instruct-q4_k_m.gguf` trong Downloads. Trình duyệt hỗ trợ có thể nhớ liên kết đến tệp. Nếu được hỏi lại quyền đọc, hãy chọn tệp cũ. Với máy chủ AI cục bộ, mở thẳng tab **Custom API** trong hộp xác nhận.
+
+**Đặt nhịp học của riêng bạn** bằng cách chọn từ 1 đến 3 lượt luyện mỗi ngày ở Lộ trình. Xem biểu đồ 7 ngày và số ngày hoàn thành phiếu trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
+
 Tiến độ nằm trong trình duyệt trên thiết bị bạn đang dùng. Hãy quay lại bằng cùng địa chỉ và trình duyệt. Xóa dữ liệu trang có thể làm mất tiến độ.
 
 ## Góp ý cho Mochi
