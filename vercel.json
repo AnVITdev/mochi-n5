@@ -1,1 +1,1 @@
-{"framework":null,"outputDirectory":"site","headers":[{"source":"/(.*)","headers":[{"key":"Cache-Control","value":"no-store, max-age=0"},{"key":"X-Content-Type-Options","value":"nosniff"}]}]}
+{"framework": null, "outputDirectory": "site", "headers": [{"source": "/(.*)", "headers": [{"key": "Cache-Control", "value": "no-store, max-age=0"}, {"key": "X-Content-Type-Options", "value": "nosniff"}]}], "functions": {"api/news.mjs": {"includeFiles": "node_modules/kuromoji/dict/**"}}}

@@ -10,6 +10,21 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
+## Có gì mới ở bản 1.7
+
+- Mở **Bài 0** trong [Lộ trình](https://mochi-n5-study.vercel.app/learn.html) để nghe 104 âm, chuyển giữa Hiragana và Katakana rồi tự kiểm tra.
+- Chọn **Từ vựng** để xem từng nhóm 5 từ, gõ tiếng Nhật từ gợi ý hoặc tranh, và thử lại các từ vừa sai. Có thể tắt phần nghe trong lượt luyện.
+- Luyện nghe 9 đoạn hội thoại dài với các chi tiết bị thay đổi giữa chừng. Đây là hội thoại tự biên soạn, dùng giọng tổng hợp VOICEVOX Nemo. Có đường dẫn đến bản thu của Japan Foundation trong bài.
+- Đọc 3 bản tin N5 tự soạn hoặc mở tiêu đề và bài gốc của NHK. Ngày trên tin là ngày đăng. Cách đọc tiêu đề tự động có thể sai ở tên riêng.
+- Vào **Cài đặt** để đổi ngôn ngữ, bật hoặc ẩn cách đọc phía trên kanji. Tiếng Việt và English có sẵn, Español và Português tải theo yêu cầu. Các bản dịch tự động có thể có sai sót.
+
+### Dữ liệu và nguồn
+
+Thống kê học tập mặc định tắt. Khi bạn đồng ý, máy chủ cộng số lượt theo ngày vào Supabase. Bạn có thể đổi lựa chọn trong Cài đặt. Điểm và tiến trình vẫn được lưu trên thiết bị. Chế độ thời tiết tự động dùng thành phố đã chọn (ban đầu là Hà Nội), không lấy GPS.
+
+Hình từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
+
+
 <details>
 <summary>Xem đáp án và hai câu ví dụ</summary>
 
