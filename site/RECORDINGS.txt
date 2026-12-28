@@ -1,0 +1,301 @@
+VOICEVOX Nemo · https://voicevox.hiroshiba.jp/nemo/
+Giọng tổng hợp cho hội thoại động và các tệp ngoài danh sách bản thu dưới đây.
+
+Japanese vocabulary pronunciation audio · Tofugu https://www.tofugu.com and WaniKani https://www.wanikani.com
+https://github.com/tofugu/japanese-vocabulary-pronunciation-audio/tree/9725e0e7d628ab616e8b14e126d3daa33eba8d36/lib/mp3
+CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · Unmodified audio
+1-0.mp3	私【わたし】.mp3
+1-1.mp3	彼【かれ】.mp3
+1-2.mp3	彼女【かのじょ】.mp3
+1-4.mp3	お母さん【おかあさん】.mp3
+1-5.mp3	お父さん【おとうさん】.mp3
+1-6.mp3	教師【きょうし】.mp3
+1-7.mp3	先生【せんせい】.mp3
+1-8.mp3	学生【がくせい】.mp3
+1-9.mp3	運転手【うんてんしゅ】.mp3
+1-10.mp3	会社員【かいしゃいん】.mp3
+1-12.mp3	医者【いしゃ】.mp3
+1-14.mp3	留学生【りゅうがくせい】.mp3
+1-15.mp3	大学【だいがく】.mp3
+1-16.mp3	病院【びょういん】.mp3
+1-17.mp3	日本【にほん】.mp3
+1-19.mp3	韓国【かんこく】.mp3
+1-20.mp3	中国【ちゅうごく】.mp3
+1-26.mp3	皆さん【みなさん】.mp3
+1-28.mp3	誰【だれ】.mp3
+2-1.mp3	携帯【けいたい】.mp3
+2-6.mp3	車【くるま】.mp3
+2-7.mp3	時計【とけい】.mp3
+2-10.mp3	鉛筆【えんぴつ】.mp3
+2-12.mp3	本【ほん】.mp3
+2-14.mp3	手帳【てちょう】.mp3
+2-15.mp3	辞書【じしょ】.mp3
+2-16.mp3	新聞【しんぶん】.mp3
+2-17.mp3	雑誌【ざっし】.mp3
+2-18.mp3	名刺【めいし】.mp3
+2-21.mp3	帽子【ぼうし】.mp3
+2-22.mp3	財布【さいふ】.mp3
+2-24.mp3	靴【くつ】.mp3
+2-26.mp3	靴下【くつした】.mp3
+2-27.mp3	鍵【かぎ】.mp3
+2-28.mp3	傘【かさ】.mp3
+2-29.mp3	机【つくえ】.mp3
+2-30.mp3	椅子【いす】.mp3
+3-0.mp3	受付【うけつけ】.mp3
+3-2.mp3	階段【かいだん】.mp3
+3-4.mp3	お手洗い【おてあらい】.mp3
+3-5.mp3	家【いえ】.mp3
+3-6.mp3	部屋【へや】.mp3
+3-7.mp3	教室【きょうしつ】.mp3
+3-8.mp3	事務所【じむしょ】.mp3
+3-9.mp3	会議室【かいぎしつ】.mp3
+3-10.mp3	食堂【しょくどう】.mp3
+3-13.mp3	映画館【えいがかん】.mp3
+3-14.mp3	喫茶店【きっさてん】.mp3
+3-16.mp3	図書館【としょかん】.mp3
+3-17.mp3	会社【かいしゃ】.mp3
+3-18.mp3	学校【がっこう】.mp3
+4-6.mp3	月曜日【げつようび】.mp3
+4-7.mp3	火曜日【かようび】.mp3
+4-8.mp3	水曜日【すいようび】.mp3
+4-9.mp3	木曜日【もくようび】.mp3
+4-10.mp3	金曜日【きんようび】.mp3
+4-11.mp3	土曜日【どようび】.mp3
+4-12.mp3	日曜日【にちようび】.mp3
+4-14.mp3	今【いま】.mp3
+4-15.mp3	午前【ごぜん】.mp3
+4-16.mp3	午後【ごご】.mp3
+4-17.mp3	朝【あさ】.mp3
+5-0.mp3	飛行機【ひこうき】.mp3
+5-1.mp3	船【ふね】.mp3
+5-2.mp3	電車【でんしゃ】.mp3
+5-6.mp3	自転車【じてんしゃ】.mp3
+5-9.mp3	美術館【びじゅつかん】.mp3
+5-11.mp3	友達【ともだち】.mp3
+5-12.mp3	家族【かぞく】.mp3
+5-14.mp3	日記【にっき】.mp3
+5-15.mp3	授業【じゅぎょう】.mp3
+6-2.mp3	卵【たまご】.mp3
+6-3.mp3	肉【にく】.mp3
+6-4.mp3	魚【さかな】.mp3
+6-5.mp3	野菜【やさい】.mp3
+6-6.mp3	果物【くだもの】.mp3
+6-8.mp3	水【みず】.mp3
+6-9.mp3	お茶【おちゃ】.mp3
+6-11.mp3	薬【くすり】.mp3
+6-13.mp3	手紙【てがみ】.mp3
+6-14.mp3	音楽【おんがく】.mp3
+6-15.mp3	映画【えいが】.mp3
+7-0.mp3	父【ちち】.mp3
+7-1.mp3	母【はは】.mp3
+7-4.mp3	手【て】.mp3
+7-5.mp3	箸【はし】.mp3
+7-8.mp3	紙【かみ】.mp3
+7-9.mp3	花【はな】.mp3
+7-12.mp3	切符【きっぷ】.mp3
+7-14.mp3	お金【おかね】.mp3
+8-1.mp3	綺麗【きれい】.mp3
+8-2.mp3	親切【しんせつ】.mp3
+8-3.mp3	元気【げんき】.mp3
+8-4.mp3	静か【しずか】.mp3
+8-6.mp3	有名【ゆうめい】.mp3
+8-7.mp3	便利【べんり】.mp3
+8-8.mp3	暇【ひま】.mp3
+8-9.mp3	忙しい【いそがしい】.mp3
+8-10.mp3	大きい【おおきい】.mp3
+8-11.mp3	小さい【ちいさい】.mp3
+8-12.mp3	新しい【あたらしい】.mp3
+8-13.mp3	古い【ふるい】.mp3
+8-15.mp3	悪い【わるい】.mp3
+8-16.mp3	暑い【あつい】.mp3
+8-17.mp3	寒い【さむい】.mp3
+8-18.mp3	冷たい【つめたい】.mp3
+9-1.mp3	お婆さん【おばあさん】.mp3
+9-2.mp3	風邪【かぜ】.mp3
+9-3.mp3	歯医者【はいしゃ】.mp3
+9-4.mp3	熱【ねつ】.mp3
+9-5.mp3	料理【りょうり】.mp3
+9-6.mp3	飲み物【のみもの】.mp3
+9-8.mp3	野球【やきゅう】.mp3
+9-10.mp3	歌【うた】.mp3
+9-12.mp3	歌舞伎【かぶき】.mp3
+9-13.mp3	絵【え】.mp3
+9-14.mp3	字【じ】.mp3
+9-15.mp3	漢字【かんじ】.mp3
+9-16.mp3	歯【は】.mp3
+10-0.mp3	男の人【おとこのひと】.mp3
+10-1.mp3	女の人【おんなのひと】.mp3
+10-2.mp3	男の子【おとこのこ】.mp3
+10-3.mp3	女の子【おんなのこ】.mp3
+10-4.mp3	犬【いぬ】.mp3
+10-5.mp3	猫【ねこ】.mp3
+10-6.mp3	木【き】.mp3
+10-7.mp3	箱【はこ】.mp3
+10-8.mp3	冷蔵庫【れいぞうこ】.mp3
+10-11.mp3	公園【こうえん】.mp3
+10-12.mp3	本屋【ほんや】.mp3
+10-13.mp3	池【いけ】.mp3
+11-0.mp3	お兄さん【おにいさん】.mp3
+11-1.mp3	お姉さん【おねえさん】.mp3
+11-2.mp3	弟【おとうと】.mp3
+11-3.mp3	妹【いもうと】.mp3
+11-5.mp3	葉書【はがき】.mp3
+11-6.mp3	本棚【ほんだな】.mp3
+11-7.mp3	寮【りょう】.mp3
+11-8.mp3	田舎【いなか】.mp3
+11-9.mp3	動物【どうぶつ】.mp3
+11-10.mp3	昼寝【ひるね】.mp3
+11-11.mp3	一つ【ひとつ】.mp3
+11-12.mp3	二つ【ふたつ】.mp3
+11-13.mp3	三つ【みっつ】.mp3
+11-14.mp3	四つ【よっつ】.mp3
+11-15.mp3	五つ【いつつ】.mp3
+11-16.mp3	六つ【むっつ】.mp3
+11-17.mp3	七つ【ななつ】.mp3
+11-18.mp3	八つ【やっつ】.mp3
+11-19.mp3	九つ【ここのつ】.mp3
+12-0.mp3	多い【おおい】.mp3
+12-1.mp3	少ない【すくない】.mp3
+12-2.mp3	重い【おもい】.mp3
+12-3.mp3	軽い【かるい】.mp3
+12-4.mp3	春【はる】.mp3
+12-5.mp3	夏【なつ】.mp3
+12-6.mp3	秋【あき】.mp3
+12-7.mp3	冬【ふゆ】.mp3
+12-8.mp3	雨【あめ】.mp3
+12-9.mp3	雪【ゆき】.mp3
+12-10.mp3	曇り【くもり】.mp3
+12-13.mp3	空港【くうこう】.mp3
+12-14.mp3	海【うみ】.mp3
+12-16.mp3	祭【まつり】.mp3
+12-17.mp3	試験【しけん】.mp3
+13-0.mp3	寂しい【さびしい】.mp3
+13-1.mp3	眠い【ねむい】.mp3
+13-2.mp3	美術【びじゅつ】.mp3
+13-3.mp3	釣り【つり】.mp3
+13-5.mp3	川【かわ】.mp3
+13-6.mp3	刺身【さしみ】.mp3
+13-7.mp3	牛乳【ぎゅうにゅう】.mp3
+14-0.mp3	塩【しお】.mp3
+14-1.mp3	砂糖【さとう】.mp3
+14-2.mp3	布団【ふとん】.mp3
+14-3.mp3	窓【まど】.mp3
+14-7.mp3	切手【きって】.mp3
+14-8.mp3	封筒【ふうとう】.mp3
+14-10.mp3	手伝う【てつだう】.mp3
+14-11.mp3	消す【けす】.mp3
+14-12.mp3	話す【はなす】.mp3
+14-13.mp3	待つ【まつ】.mp3
+14-14.mp3	持つ【もつ】.mp3
+14-15.mp3	取る【とる】.mp3
+14-16.mp3	曲がる【まがる】.mp3
+14-17.mp3	急ぐ【いそぐ】.mp3
+14-18.mp3	呼ぶ【よぶ】.mp3
+15-0.mp3	危ない【あぶない】.mp3
+15-1.mp3	日記【にっき】.mp3
+15-2.mp3	資料【しりょう】.mp3
+15-9.mp3	時刻表【じこくひょう】.mp3
+15-10.mp3	服【ふく】.mp3
+15-13.mp3	道【みち】.mp3
+16-0.mp3	強い【つよい】.mp3
+16-1.mp3	弱い【よわい】.mp3
+16-2.mp3	髪【かみ】.mp3
+16-3.mp3	顔【かお】.mp3
+16-4.mp3	足【あし】.mp3
+16-5.mp3	湖【みずうみ】.mp3
+16-10.mp3	出す【だす】.mp3
+16-11.mp3	押す【おす】.mp3
+16-12.mp3	浴びる【あびる】.mp3
+16-13.mp3	入れる【いれる】.mp3
+17-0.mp3	広い【ひろい】.mp3
+17-1.mp3	狭い【せまい】.mp3
+17-4.mp3	荷物【にもつ】.mp3
+17-5.mp3	会議【かいぎ】.mp3
+17-6.mp3	病気【びょうき】.mp3
+17-8.mp3	払う【はらう】.mp3
+17-9.mp3	出す【だす】.mp3
+17-10.mp3	返す【かえす】.mp3
+17-11.mp3	脱ぐ【ぬぐ】.mp3
+17-12.mp3	心配する【しんぱいする】.mp3
+18-1.mp3	鳥【とり】.mp3
+18-3.mp3	洗う【あらう】.mp3
+18-4.mp3	歌う【うたう】.mp3
+18-5.mp3	弾く【ひく】.mp3
+18-6.mp3	捨てる【すてる】.mp3
+18-7.mp3	運転する【うんてんする】.mp3
+19-0.mp3	彼氏【かれし】.mp3
+19-2.mp3	登る【のぼる】.mp3
+19-3.mp3	掃除する【そうじする】.mp3
+19-4.mp3	洗濯する【せんたくする】.mp3
+19-10.mp3	段々【だんだん】.mp3
+20-0.mp3	恋人【こいびと】.mp3
+20-2.mp3	直す【なおす】.mp3
+21-0.mp3	息子【むすこ】.mp3
+21-1.mp3	娘【むすめ】.mp3
+21-2.mp3	雲【くも】.mp3
+21-3.mp3	試合【しあい】.mp3
+21-4.mp3	交通【こうつう】.mp3
+21-6.mp3	勝つ【かつ】.mp3
+21-7.mp3	不便【ふべん】.mp3
+21-8.mp3	大丈夫【だいじょうぶ】.mp3
+21-10.mp3	意見【いけん】.mp3
+21-16.mp3	最近【さいきん】.mp3
+22-2.mp3	眼鏡【めがね】.mp3
+22-3.mp3	寺【てら】.mp3
+22-4.mp3	台風【たいふう】.mp3
+22-5.mp3	お土産【おみやげ】.mp3
+22-6.mp3	地図【ちず】.mp3
+22-7.mp3	履く【はく】.mp3
+22-8.mp3	被る【かぶる】.mp3
+22-9.mp3	掛ける【かける】.mp3
+22-11.mp3	大変【たいへん】.mp3
+22-12.mp3	日【ひ】.mp3
+23-0.mp3	長い【ながい】.mp3
+23-1.mp3	短い【みじかい】.mp3
+23-2.mp3	交差点【こうさてん】.mp3
+23-3.mp3	信号【しんごう】.mp3
+23-4.mp3	橋【はし】.mp3
+23-5.mp3	駐車場【ちゅうしゃじょう】.mp3
+23-8.mp3	電池【でんち】.mp3
+23-10.mp3	歩く【あるく】.mp3
+23-11.mp3	動く【うごく】.mp3
+23-12.mp3	渡る【わたる】.mp3
+23-13.mp3	触る【さわる】.mp3
+23-14.mp3	疲れる【つかれる】.mp3
+24-1.mp3	弁当【べんとう】.mp3
+24-2.mp3	洋服【ようふく】.mp3
+24-4.mp3	入れる【いれる】.mp3
+24-5.mp3	紹介する【しょうかいする】.mp3
+24-8.mp3	全部【ぜんぶ】.mp3
+25-0.mp3	体【からだ】.mp3
+25-2.mp3	調子【ちょうし】.mp3
+25-4.mp3	日本製【にほんせい】.mp3
+
+Tatoeba · Unmodified recordings · for non-commercial study
+CC BY-NC 4.0 https://creativecommons.org/licenses/by-nc/4.0/ except fal (CC BY 4.0 https://creativecommons.org/licenses/by/4.0/).
+Text · Tatoeba contributors · https://creativecommons.org/licenses/by/2.0/fr/
+jp-88248.mp3	fal · #1283521 · 彼女は先生です。 https://tatoeba.org/en/sentences/show/88248
+jp-150488.mp3	Mizu · #12565 · 時計をなくしました。 https://tatoeba.org/en/sentences/show/150488
+jp-201726.mp3	yomi · #12690 · トイレはどこですか。 https://tatoeba.org/en/sentences/show/201726
+jp-80407.mp3	Mizu · #12206 · 明日は日曜日です。 https://tatoeba.org/en/sentences/show/80407
+jp-187170.mp3	Mizu · #12642 · 夏休みはどこかへ行きましたか。 https://tatoeba.org/en/sentences/show/187170
+jp-190671.mp3	Mizu · #12654 · 一休みしませんか。 https://tatoeba.org/en/sentences/show/190671
+jp-198275.mp3	Mizu · #12674 · はさみを貸してくださいますか。 https://tatoeba.org/en/sentences/show/198275
+jp-171591.mp3	yomi · #12572 · 今日は暑いですね。 https://tatoeba.org/en/sentences/show/171591
+jp-81837.mp3	Mizu · #12211 · 僕は水泳が苦手です。 https://tatoeba.org/en/sentences/show/81837
+jp-142339.mp3	Mizu · #12549 · 石鹸がありません。 https://tatoeba.org/en/sentences/show/142339
+jp-137485.mp3	huizi99 · #12513 · 大人２枚ください。 https://tatoeba.org/en/sentences/show/137485
+jp-189306.mp3	Mizu · #12648 · 映画は面白かったですか？ https://tatoeba.org/en/sentences/show/189306
+jp-2416433.mp3	Mizu · #137835 · まさにこれが欲しかったんです。 https://tatoeba.org/en/sentences/show/2416433
+jp-140360.mp3	huizi99 · #12545 · 窓を開けてください。 https://tatoeba.org/en/sentences/show/140360
+jp-79072.mp3	Mizu · #12202 · 夕食後は外出してはいけません。 https://tatoeba.org/en/sentences/show/79072
+jp-188900.mp3	yomi · #12647 · 駅はここから車で10分です。 https://tatoeba.org/en/sentences/show/188900
+jp-123791.mp3	huizi99 · #12237 · 動かないでください。 https://tatoeba.org/en/sentences/show/123791
+jp-2244824.mp3	Mizu · #112762 · 母は英語があまりできません。 https://tatoeba.org/en/sentences/show/2244824
+jp-2298473.mp3	Mizu · #124302 · 人前で歌を歌ったことはありますか？ https://tatoeba.org/en/sentences/show/2298473
+jp-201705.mp3	Mizu · #12689 · どういう意味ですか？ https://tatoeba.org/en/sentences/show/201705
+jp-200730.mp3	Mizu · #12685 · どちらの方が正しいと思いますか。 https://tatoeba.org/en/sentences/show/200730
+jp-137045.mp3	Mizu · #12512 · このケーキ、誰が作ったんですか？ https://tatoeba.org/en/sentences/show/137045
+jp-187048.mp3	huizi99 · #12641 · 家の外で待っていてください。 https://tatoeba.org/en/sentences/show/187048
+jp-2419799.mp3	Mizu · #137881 · これ誰にもらったんですか？ https://tatoeba.org/en/sentences/show/2419799
+jp-194459.mp3	Mizu · #12663 · もうこれ以上待てません。 https://tatoeba.org/en/sentences/show/194459

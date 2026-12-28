@@ -1,0 +1,9 @@
+.vercel
+node_modules
+.cache
+*.map
+.env*
+build
+release
+*.gguf
+*.log
