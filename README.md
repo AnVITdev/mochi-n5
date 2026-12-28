@@ -10,9 +10,19 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
-## Có gì mới ở bản 1.7
+## Có gì mới ở bản 1.8
 
-- Mở **Bài 0** trong [Lộ trình](https://mochi-n5-study.vercel.app/learn.html) để nghe 104 âm, chuyển giữa Hiragana và Katakana rồi tự kiểm tra.
+Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đổi theo mùa. Mở **Ôn tập** để chọn thành phố, đổi cảnh hoặc tắt hiệu ứng. Vào **Hồ sơ** để đặt mục tiêu trong ngày.
+
+**Học theo nhóm** gồm tối đa năm từ. Mỗi lần chỉ hiện một câu. Xem đáp án sau mỗi lượt, ôn lại từ sai sau vài câu và xem nhóm đến hạn ở Ôn tập. Minitest và đề thi vẫn chấm sau khi nộp.
+
+**Trợ lý Mochi** trong Cài đặt là hướng dẫn trên máy. Bạn có thể hỏi về cách học, mở bài hoặc tìm mục trong app. Hướng dẫn chỉ mở trang khi bạn nhấn nút, không cần tải Qwen.
+
+**Gọi Qwen lần sau** nhanh hơn nếu bạn lưu bản riêng trong trình duyệt. Trong Cài đặt → AI ngoại tuyến, chọn tệp có sẵn rồi nhấn **Lưu thêm bản dùng tự động**. Bạn cần khoảng 1,2 GB trống. Nếu dung lượng hạn chế, có thể dùng tệp trực tiếp trong thẻ hiện tại. Mỗi lần gọi vẫn cần xác nhận.
+
+### Học liệu
+
+- Mở **Bài 0** trong [Ôn tập](https://mochi-n5-study.vercel.app/review.html) để nghe 104 âm, chuyển giữa Hiragana và Katakana rồi tự kiểm tra.
 - Chọn **Từ vựng** để xem từng nhóm 5 từ, gõ tiếng Nhật từ gợi ý hoặc tranh, và thử lại các từ vừa sai. Có thể tắt phần nghe trong lượt luyện.
 - Luyện nghe 9 đoạn hội thoại dài với các chi tiết bị thay đổi giữa chừng. Đây là hội thoại tự biên soạn, dùng giọng tổng hợp VOICEVOX Nemo. Có đường dẫn đến bản thu của Japan Foundation trong bài.
 - Đọc 3 bản tin N5 tự soạn hoặc mở tiêu đề và bài gốc của NHK. Ngày trên tin là ngày đăng. Cách đọc tiêu đề tự động có thể sai ở tên riêng.
@@ -73,7 +83,7 @@ Bạn có thể học và luyện theo **6 tình huống** có sẵn mà không 
 
 **Đã tải Qwen?** Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → Gọi gia sư → Qwen. Chọn tệp `qwen2.5-1.5b-instruct-q4_k_m.gguf` trong Downloads. Trình duyệt hỗ trợ có thể nhớ liên kết đến tệp. Nếu được hỏi lại quyền đọc, hãy chọn tệp cũ. Với máy chủ AI cục bộ, mở thẳng tab **Custom API** trong hộp xác nhận.
 
-**Đặt nhịp học của riêng bạn** bằng cách chọn từ 1 đến 3 lượt luyện mỗi ngày ở Lộ trình. Xem biểu đồ 7 ngày và số ngày hoàn thành phiếu trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
+**Đặt nhịp học của riêng bạn** bằng cách chọn từ 1 đến 3 lượt luyện mỗi ngày ở Hồ sơ. Xem biểu đồ 7 ngày và số ngày hoàn thành lượt luyện trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
 
 Tiến độ nằm trong trình duyệt trên thiết bị bạn đang dùng. Hãy quay lại bằng cùng địa chỉ và trình duyệt. Xóa dữ liệu trang có thể làm mất tiến độ.
 
