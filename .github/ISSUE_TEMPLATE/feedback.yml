@@ -1,0 +1,31 @@
+name: Góp ý cho Mochi N5
+description: Báo lỗi ứng dụng, góp ý về tiếng Nhật hoặc đề xuất tính năng.
+body:
+  - type: markdown
+    attributes:
+      value: Góp ý sẽ hiển thị công khai. Vui lòng bỏ thông tin cá nhân, khóa API và bản ghi âm riêng tư.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Phần bạn muốn góp ý
+      options:
+        - Bài học hoặc đáp án
+        - Phát âm và furigana
+        - Speak và ghi âm
+        - Thi thử
+        - Giao diện và thao tác
+        - Đề xuất khác
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Trang, bài hoặc câu hỏi
+      placeholder: Bài 07, phần Nghe, câu 2
+  - type: textarea
+    id: detail
+    attributes:
+      label: Điều bạn gặp và điều bạn mong đợi
+      description: Nếu là lỗi thao tác, hãy ghi các bước để tái hiện và tên trình duyệt.
+    validations:
+      required: true

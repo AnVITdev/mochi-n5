@@ -1,0 +1,78 @@
+<p align="center">
+  <a href="https://mochi-n5-study.vercel.app/learn.html"><img src="media/mochi-n5.png" alt="Mochi N5 · Học tiếng Nhật cho người Việt. Nhấn để mở bài học đầu tiên" width="100%"></a>
+</p>
+
+<p align="center">
+  <strong><a href="https://mochi-n5-study.vercel.app/learn.html">Bắt đầu học</a>　·　<a href="https://mochi-n5-study.vercel.app/speak.html">Luyện nói</a>　·　<a href="https://mochi-n5-study.vercel.app/exam.html">Thi thử N5</a>　·　<a href="https://mochi-n5-study.vercel.app/review.html">Ôn tập</a></strong>
+</p>
+
+# Mochi N5 · Học tiếng Nhật cho người Việt
+
+**Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
+
+<details>
+<summary>Xem đáp án và hai câu ví dụ</summary>
+
+| Bản thu | Cách viết | Ví dụ |
+| --- | --- | --- |
+| 1 | 箸 · đũa | 箸でご飯を食べます。Tôi ăn cơm bằng đũa. |
+| 2 | 橋 · cầu | 橋を渡ります。Tôi đi qua cầu. |
+
+Theo [Đại học Ngoại ngữ Tokyo](https://www.coelang.tufs.ac.jp/ja/en/pmod/practical/01-08-01.php), trong giọng Tokyo, 箸 thường bắt đầu cao rồi hạ xuống, còn 橋 đi từ thấp lên cao. Khi nghe cả câu, các từ xung quanh cũng giúp bạn nhận ra nghĩa.
+
+</details>
+
+Mochi N5 có **25 bài học** với giải thích bằng tiếng Việt, chữ Nhật kèm furigana và bài kiểm tra riêng. Mở trên điện thoại hoặc máy tính để học ngay, không cần đăng ký.
+
+| Đọc bài giảng | Luyện nói | Làm đề bằng tiếng Nhật |
+| :---: | :---: | :---: |
+| [![Bài học về đại từ và cách giới thiệu bản thân](media/lecture.png)](https://mochi-n5-study.vercel.app/learn.html) | [![Bảng điều khiển luyện nói trong giao diện tối](media/speak-dark.png)](https://mochi-n5-study.vercel.app/speak.html) | [![Phần từ vựng của đề N5](media/jlpt.png)](https://mochi-n5-study.vercel.app/exam.html) |
+| Nghe từng từ và xem cách dùng | Chọn giọng, tốc độ và tình huống | Xem lời giải sau khi nộp |
+
+## Hôm nay bạn muốn học gì?
+
+- **Mới bắt đầu** → Vào [Bài 01](https://mochi-n5-study.vercel.app/learn.html), học cách giới thiệu bản thân rồi thử gõ わたし bằng bàn phím Nhật tích hợp.
+- **Đã học đến Bài 10** → Chọn Bài 11 và làm bài kiểm tra mở khóa. Đạt 12/20 câu từ Bài 1–10 là có thể học tiếp.
+- **Muốn nghe rõ từng âm** → Vào [Speak](https://mochi-n5-study.vercel.app/speak.html), chọn **Luyện theo bài → Nói theo bản thu**. Nghe chậm ở 0,75× rồi thử nói lại ở 1×. Bạn có thể thu giọng mình để đối chiếu.
+- **Sắp thi** → Chọn [một trong ba đề N5](https://mochi-n5-study.vercel.app/exam.html). Mỗi đề có 67 câu, gồm từ vựng, ngữ pháp, đọc và nghe. Đề tự biên soạn để luyện tập, không phải đề thi chính thức.
+
+<details>
+<summary><strong>Xem lộ trình và cách tính điểm</strong></summary>
+
+![Lộ trình trên máy tính với năm hoạt động của Bài 01](media/learn.png)
+
+| Hoạt động | Nội dung | Mốc đạt |
+| --- | --- | --- |
+| Học theo bài | Từ vựng, ngữ pháp, nghe, nói | 70% mỗi lượt |
+| Kiểm tra một bài | 28–29 ý trong 25 phút | 60% để công nhận cả bài |
+| Kamatsu | 6 đề theo cụm bài, 40 ý trong 45 phút | 80% |
+| Cuối kỳ 1 và 2 | Bài 1–13 và Bài 1–25, 40 ý trong 60 phút | 80% |
+
+Bạn có thể sửa đáp án trước khi nộp. Đồng hồ của đề thi vẫn chạy khi bạn rời trang.
+
+</details>
+
+## Trước khi bật mic
+
+Bạn có thể học và luyện theo **6 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
+
+Tiến độ nằm trong trình duyệt trên thiết bị bạn đang dùng. Hãy quay lại bằng cùng địa chỉ và trình duyệt. Xóa dữ liệu trang có thể làm mất tiến độ.
+
+## Góp ý cho Mochi
+
+Nếu bạn thấy một câu chưa tự nhiên hoặc nghe thấy cách đọc khác với furigana, hãy [gửi góp ý kèm số bài](https://github.com/AnVITdev/mochi-n5/issues/new?template=feedback.yml). Nếu Mochi giúp bạn học đều hơn, hãy **bấm Star ⭐** ở đầu trang để lưu dự án và giúp người học khác tìm thấy nó.
+
+<details>
+<summary>English · About Mochi N5</summary>
+
+A free Japanese study app for Vietnamese speakers. Follow 25 lessons, practise shadowing with recorded Japanese speech, or take one of three original N5 practice exams. [Try the app](https://mochi-n5-study.vercel.app/learn.html) without creating an account. Progress is stored in your browser.
+
+</details>
+
+## Học liệu và ghi công
+
+- 266 mục từ dùng bản thu của [Tofugu và WaniKani](https://github.com/tofugu/japanese-vocabulary-pronunciation-audio) theo CC BY-SA 4.0.
+- 25 câu thu thật từ [Tatoeba](https://tatoeba.org/en/downloads) do fal, huizi99, Mizu và yomi đọc. Các bản thu có điều kiện sử dụng khác nhau, trong đó có giới hạn phi thương mại.
+- Các đoạn tổng hợp dùng [VOICEVOX Nemo](https://voicevox.hiroshiba.jp/nemo/term/). Xem [nguồn và giấy phép từng tệp](site/RECORDINGS.txt).
+
+Kho này lưu bản web đã biên dịch để phát hành. Mã nguồn phát triển, khóa riêng và mô hình Qwen không nằm trong kho. Hãy kiểm tra giấy phép của từng tài liệu trước khi sử dụng lại.
