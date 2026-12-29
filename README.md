@@ -1,19 +1,23 @@
 <p align="center">
-  <a href="https://mochi-n5-study.vercel.app/learn.html"><img src="media/mochi-n5.png" alt="Mochi N5 · Học tiếng Nhật cho người Việt. Nhấn để mở bài học đầu tiên" width="100%"></a>
+  <a href="https://mochi-n5-study.vercel.app/learn.html"><img src="site/share-learn.png" alt="Kotanori N5 · Học tiếng Nhật cho người Việt. Nhấn để mở bài học đầu tiên" width="100%"></a>
 </p>
 
 <p align="center">
   <strong><a href="https://mochi-n5-study.vercel.app/learn.html">Bắt đầu học</a>　·　<a href="https://mochi-n5-study.vercel.app/speak.html">Luyện nói</a>　·　<a href="https://mochi-n5-study.vercel.app/exam.html">Thi thử N5</a>　·　<a href="https://mochi-n5-study.vercel.app/review.html">Ôn tập</a></strong>
 </p>
 
-# Mochi N5 · Học tiếng Nhật cho người Việt
+# Kotanori N5 · Học tiếng Nhật cho người Việt
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
-## Có gì mới ở bản 1.9
+## Có gì mới ở bản 2.0
+
+Kotanori N5 là tên mới của Mochi N5. Địa chỉ web cũ vẫn hoạt động để bạn tiếp tục học với tiến trình trên trình duyệt hiện tại.
+
+- [Thi thử](https://mochi-n5-study.vercel.app/exam.html) có thêm 3 đề tự soạn, tổng cộng 6 đề 90 phút. Mỗi đề có 43 câu viết và 24 câu nghe.
 
 - Bắt đầu ở **Bài 0** để học Hiragana và Katakana, chọn ngôn ngữ và bật romaji nếu cần.
-- Mở [Kanji](https://mochi-n5-study.vercel.app/kanji.html) để luyện 118 chữ theo 20 bài, gồm bài ôn tập số 11.
+- Mở [Kanji](https://mochi-n5-study.vercel.app/kanji.html) để tập viết theo nét mẫu trong 20 unit của Minna (220 chữ) hoặc chuyển sang giáo trình 118 chữ. Có thể chọn một chữ, một unit hoặc bộ 12 chữ.
 - Ghép cặp, chọn từ theo tranh và luyện lại những câu sai. Vào Hồ sơ để đặt mục tiêu viết đúng 5, 10 hoặc 15 từ mỗi ngày và xem 17 thành tích.
 - [Đọc hiểu](https://mochi-n5-study.vercel.app/review.html) có 6 bài với 18 câu và lời giải sau khi nộp. Tab Tin NHK mở bài gốc trên NHK.
 - Thử [Speak](https://mochi-n5-study.vercel.app/speak.html) để so lời nhận dạng trên máy với mẫu. Điểm 0–100 phản ánh mức khớp lời, chưa đo ngữ điệu.
@@ -21,16 +25,16 @@
 
 Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đổi theo mùa. Mở **Ôn tập** để chọn thành phố, đổi cảnh hoặc tắt hiệu ứng. Vào **Hồ sơ** để đặt mục tiêu trong ngày.
 
-**Học theo nhóm** gồm tối đa năm từ. Mỗi lần chỉ hiện một câu. Xem đáp án sau mỗi lượt, ôn lại từ sai sau vài câu và xem nhóm đến hạn ở Ôn tập. Minitest và đề thi vẫn chấm sau khi nộp.
+**Học theo nhóm** gồm 3–8 từ cùng chủ đề. Mỗi lần chỉ hiện một câu. Xem đáp án sau mỗi lượt, ôn lại từ sai sau vài câu và xem nhóm đến hạn ở Ôn tập. Minitest và đề thi vẫn chấm sau khi nộp.
 
-**Trợ lý Mochi** trong Cài đặt là hướng dẫn trên máy. Bạn có thể hỏi về cách học, mở bài hoặc tìm mục trong app. Hướng dẫn chỉ mở trang khi bạn nhấn nút, không cần tải Qwen.
+**Trợ lý Kotanori** trong Cài đặt là hướng dẫn trên máy. Bạn có thể hỏi về cách học, mở bài hoặc tìm mục trong app. Hướng dẫn chỉ mở trang khi bạn nhấn nút, không cần tải Qwen.
 
 **Gọi Qwen lần sau** nhanh hơn nếu bạn lưu bản riêng trong trình duyệt. Trong Cài đặt → AI ngoại tuyến, chọn tệp có sẵn rồi nhấn **Lưu thêm bản dùng tự động**. Bạn cần khoảng 1,2 GB trống. Nếu dung lượng hạn chế, có thể dùng tệp trực tiếp trong thẻ hiện tại. Mỗi lần gọi vẫn cần xác nhận.
 
 ### Học liệu
 
 - Mở **Bài 0** trong [Ôn tập](https://mochi-n5-study.vercel.app/review.html) để nghe 104 âm, chuyển giữa Hiragana và Katakana rồi tự kiểm tra.
-- Chọn **Từ vựng** để xem từng nhóm 5 từ, gõ tiếng Nhật từ gợi ý hoặc tranh, và thử lại các từ vừa sai. Có thể tắt phần nghe trong lượt luyện.
+- Chọn **Từ vựng** để xem từng nhóm 3–8 từ, gõ tiếng Nhật từ gợi ý hoặc tranh, và thử lại các từ vừa sai. Có thể tắt phần nghe trong lượt luyện.
 - Luyện nghe 9 đoạn hội thoại dài với các chi tiết bị thay đổi giữa chừng. Đây là hội thoại tự biên soạn, dùng giọng tổng hợp VOICEVOX Nemo. Có đường dẫn đến bản thu của Japan Foundation trong bài.
 - Đọc 3 bản tin N5 tự soạn hoặc mở tiêu đề và bài gốc của NHK. Ngày trên tin là ngày đăng. Cách đọc tiêu đề tự động có thể sai ở tên riêng.
 - Vào **Cài đặt** để đổi ngôn ngữ, bật hoặc ẩn cách đọc phía trên kanji. Tiếng Việt và English có sẵn, Español và Português tải theo yêu cầu. Các bản dịch tự động có thể có sai sót.
@@ -39,7 +43,7 @@ Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đ
 
 Thống kê học tập mặc định tắt. Khi bạn đồng ý, máy chủ cộng số lượt theo ngày vào Supabase. Bạn có thể đổi lựa chọn trong Cài đặt. Điểm và tiến trình vẫn được lưu trên thiết bị. Chế độ thời tiết tự động dùng thành phố đã chọn (ban đầu là Hà Nội), không lấy GPS.
 
-Hình từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
+Tất cả 411 từ có hình minh họa, gồm 166 ảnh từ Wikimedia Commons và 245 hình vẽ. Xem [tác giả, nguồn và giấy phép ảnh, Lucide và KanjiVG](site/CREDITS20.txt). Hình trang trí từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
 
 
 <details>
@@ -54,7 +58,7 @@ Theo [Đại học Ngoại ngữ Tokyo](https://www.coelang.tufs.ac.jp/ja/en/pmo
 
 </details>
 
-Mochi N5 có **25 bài học** với giải thích bằng tiếng Việt, chữ Nhật kèm furigana và bài kiểm tra riêng. Mở trên điện thoại hoặc máy tính để học ngay, không cần đăng ký.
+Kotanori N5 có **25 bài học** với giải thích bằng tiếng Việt, chữ Nhật kèm furigana và bài kiểm tra riêng. Mở trên điện thoại hoặc máy tính để học ngay, không cần đăng ký.
 
 | Đọc bài giảng | Luyện nói | Làm đề bằng tiếng Nhật |
 | :---: | :---: | :---: |
@@ -66,7 +70,7 @@ Mochi N5 có **25 bài học** với giải thích bằng tiếng Việt, chữ 
 - **Mới bắt đầu** → Vào [Bài 01](https://mochi-n5-study.vercel.app/learn.html), học cách giới thiệu bản thân rồi thử gõ わたし bằng bàn phím Nhật tích hợp.
 - **Đã học đến Bài 10** → Chọn Bài 11 và làm bài kiểm tra mở khóa. Đạt 12/20 câu từ Bài 1–10 là có thể học tiếp.
 - **Muốn nghe rõ từng âm** → Vào [Speak](https://mochi-n5-study.vercel.app/speak.html), chọn **Luyện theo bài → Nói theo bản thu**. Nghe chậm ở 0,75× rồi thử nói lại ở 1×. Bạn có thể thu giọng mình để đối chiếu.
-- **Sắp thi** → Chọn [một trong ba đề N5](https://mochi-n5-study.vercel.app/exam.html). Mỗi đề có 67 câu, gồm từ vựng, ngữ pháp, đọc và nghe. Đề tự biên soạn để luyện tập, không phải đề thi chính thức.
+- **Sắp thi** → Chọn [một trong sáu đề N5](https://mochi-n5-study.vercel.app/exam.html). Mỗi đề có 67 câu, gồm từ vựng, ngữ pháp, đọc và nghe. Đề tự biên soạn để luyện tập, không phải đề thi chính thức.
 
 <details>
 <summary><strong>Xem lộ trình và cách tính điểm</strong></summary>
@@ -76,7 +80,7 @@ Mochi N5 có **25 bài học** với giải thích bằng tiếng Việt, chữ 
 | Hoạt động | Nội dung | Mốc đạt |
 | --- | --- | --- |
 | Học theo bài | Từ vựng, ngữ pháp, nghe, nói | 70% mỗi lượt |
-| Kiểm tra một bài | 28–29 ý trong 25 phút | 60% để công nhận cả bài |
+| Kiểm tra một bài | Đề trộn trong 25 phút | 60% để công nhận cả bài |
 | Kamatsu | 6 đề theo cụm bài, 40 ý trong 45 phút | 80% |
 | Cuối kỳ 1 và 2 | Bài 1–13 và Bài 1–25, 40 ý trong 60 phút | 80% |
 
@@ -86,22 +90,22 @@ Bạn có thể sửa đáp án trước khi nộp. Đồng hồ của đề thi
 
 ## Trước khi bật mic
 
-Bạn có thể học và luyện theo **6 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
+Bạn có thể học và luyện theo **14 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
 
 **Đã tải Qwen?** Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → Gọi gia sư → Qwen. Chọn tệp `qwen2.5-1.5b-instruct-q4_k_m.gguf` trong Downloads. Trình duyệt hỗ trợ có thể nhớ liên kết đến tệp. Nếu được hỏi lại quyền đọc, hãy chọn tệp cũ. Với máy chủ AI cục bộ, mở thẳng tab **Custom API** trong hộp xác nhận.
 
-**Đặt nhịp học của riêng bạn** bằng cách chọn từ 1 đến 3 lượt luyện mỗi ngày ở Hồ sơ. Xem biểu đồ 7 ngày và số ngày hoàn thành lượt luyện trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
+**Đặt nhịp học của riêng bạn** bằng cách chọn mục tiêu viết đúng 5, 10 hoặc 15 từ mỗi ngày ở Hồ sơ. Xem biểu đồ 7 ngày và số ngày hoàn thành lượt luyện trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
 
 Tiến độ nằm trong trình duyệt trên thiết bị bạn đang dùng. Hãy quay lại bằng cùng địa chỉ và trình duyệt. Xóa dữ liệu trang có thể làm mất tiến độ.
 
-## Góp ý cho Mochi
+## Góp ý cho Kotanori
 
-Nếu bạn thấy một câu chưa tự nhiên hoặc nghe thấy cách đọc khác với furigana, hãy [gửi góp ý kèm số bài](https://github.com/AnVITdev/mochi-n5/issues/new?template=feedback.yml). Nếu Mochi giúp bạn học đều hơn, hãy **bấm Star ⭐** ở đầu trang để lưu dự án và giúp người học khác tìm thấy nó.
+Nếu bạn thấy một câu chưa tự nhiên hoặc nghe thấy cách đọc khác với furigana, hãy [gửi góp ý kèm số bài](https://github.com/AnVITdev/mochi-n5/issues/new?template=feedback.yml). Nếu Kotanori giúp bạn học đều hơn, hãy **bấm Star ⭐** ở đầu trang để lưu dự án và giúp người học khác tìm thấy nó.
 
 <details>
-<summary>English · About Mochi N5</summary>
+<summary>English · About Kotanori N5</summary>
 
-A free Japanese study app for Vietnamese speakers. Follow 25 lessons, practise shadowing with recorded Japanese speech, or take one of three original N5 practice exams. [Try the app](https://mochi-n5-study.vercel.app/learn.html) without creating an account. Progress is stored in your browser.
+A free Japanese study app for Vietnamese speakers. Follow 25 lessons, practise shadowing with recorded Japanese speech, or take one of six original N5 practice exams. [Try the app](https://mochi-n5-study.vercel.app/learn.html) without creating an account. Progress is stored in your browser.
 
 </details>
 
