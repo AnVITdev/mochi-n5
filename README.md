@@ -10,7 +10,14 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
-## Có gì mới ở bản 1.8
+## Có gì mới ở bản 1.9
+
+- Bắt đầu ở **Bài 0** để học Hiragana và Katakana, chọn ngôn ngữ và bật romaji nếu cần.
+- Mở [Kanji](https://mochi-n5-study.vercel.app/kanji.html) để luyện 118 chữ theo 20 bài, gồm bài ôn tập số 11.
+- Ghép cặp, chọn từ theo tranh và luyện lại những câu sai. Vào Hồ sơ để đặt mục tiêu viết đúng 5, 10 hoặc 15 từ mỗi ngày và xem 17 thành tích.
+- [Đọc hiểu](https://mochi-n5-study.vercel.app/review.html) có 6 bài với 18 câu và lời giải sau khi nộp. Tab Tin NHK mở bài gốc trên NHK.
+- Thử [Speak](https://mochi-n5-study.vercel.app/speak.html) để so lời nhận dạng trên máy với mẫu. Điểm 0–100 phản ánh mức khớp lời, chưa đo ngữ điệu.
+
 
 Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đổi theo mùa. Mở **Ôn tập** để chọn thành phố, đổi cảnh hoặc tắt hiệu ứng. Vào **Hồ sơ** để đặt mục tiêu trong ngày.
 
