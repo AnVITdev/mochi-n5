@@ -10,7 +10,15 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
-## Có gì mới ở bản 2.0
+## Nghe thử chính giọng mình với bản 2.1
+
+Mở [Speak → Nhận giọng Nhật](https://mochi-n5-study.vercel.app/speak.html), nghe mẫu **私は学生です** rồi bấm **Thu thử**. Bạn có thể nghe lại giọng mình và đối chiếu với phần máy nghe được ngay trên thiết bị. Nếu máy chưa nhận đủ câu, app sẽ để bạn thử lại.
+
+- Có sẵn gói tiếng Nhật cục bộ của trình duyệt thì có thể dùng ngay. Bạn không cần Qwen để luyện câu mẫu.
+- Nếu máy hay nghe sai, thử **ReazonSpeech**. Gói tiếng Nhật khoảng 160 MB tải khi bạn chọn. Bộ chạy khoảng 17 MB được nạp khi dùng. Có thể xóa mô hình trong Speak. [Thông tin và giấy phép](site/asr/NOTICE.txt).
+- Qwen cho hội thoại tự do có lựa chọn tiếng Nhật, tiếng mẹ đẻ trong hồ sơ và tiếng Anh. Các mẫu câu soạn sẵn có nhãn riêng. Không cần gửi bản thu lên máy chủ Kotanori.
+
+## Các phần học
 
 Kotanori N5 là tên mới của Mochi N5. Địa chỉ web cũ vẫn hoạt động để bạn tiếp tục học với tiến trình trên trình duyệt hiện tại.
 
