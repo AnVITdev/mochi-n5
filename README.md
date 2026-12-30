@@ -10,6 +10,16 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
+## Nói rảnh tay trong 25 bài · 2.2
+
+Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
+
+- Chọn **Việt → Nhật** hoặc **Nhật → Việt**. Nghe ba từ, đợi mic mở rồi nói liền ba đáp án theo thứ tự. Chọn **Cả bài** để luyện lần lượt các nhóm cùng chủ đề.
+- **B · Mẫu câu** cho bạn nghe đề rồi biến đổi câu. **C · Đối thoại** đưa bạn vào một tình huống ngắn. **B + C** trộn sáu câu của bài. Bộ luyện có 150 câu tự soạn, gợi ý bằng lời và câu trả lời mẫu.
+- Sau khi bạn ngừng nói, app so khớp câu, đọc mẫu và tự mở mic ở câu tiếp theo. Lượt chưa khớp được hỏi lại một lần. Không cần tải Qwen. Bạn có thể tạm dừng, chuyển sang nhập chữ khi máy chưa nghe rõ hoặc kết thúc bất cứ lúc nào.
+
+Trình duyệt có gói giọng phù hợp trên máy thì dùng ngay. Với câu trả lời tiếng Việt, bạn cũng có thể chọn tải Zipformer khoảng 77 MB từ Hugging Face nếu thiết bị chưa hỗ trợ. [Nguồn và giấy phép](site/asr/NOTICE.txt). Điểm so với câu mẫu chỉ là gợi ý ôn tập, một cách trả lời khác vẫn có thể đúng.
+
 ## Nghe thử chính giọng mình với bản 2.1
 
 Mở [Speak → Nhận giọng Nhật](https://mochi-n5-study.vercel.app/speak.html), nghe mẫu **私は学生です** rồi bấm **Thu thử**. Bạn có thể nghe lại giọng mình và đối chiếu với phần máy nghe được ngay trên thiết bị. Nếu máy chưa nhận đủ câu, app sẽ để bạn thử lại.
