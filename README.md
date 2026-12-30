@@ -10,7 +10,13 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://mochi-n5-study.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://mochi-n5-study.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
-## Nói rảnh tay trong 25 bài · 2.2
+## Luyện nói và làm bài
+
+Ở [Lộ trình](https://mochi-n5-study.vercel.app/learn.html), chọn **Nói → So với mẫu** để thu âm và xem điểm về âm thanh, nhịp và độ dài. Sau khi tải mẫu, bạn có thể thu và chấm ngay trên máy khi mất mạng. Điểm chỉ để tham khảo. Chọn **Kiểm tra lời** nếu muốn đối chiếu từng từ qua gói nhận giọng.
+
+Trong phần ngữ pháp, chạm từng từ để điền vào các ô đánh số theo thứ tự. Những từ in sẵn giúp xác định vị trí các phần còn lại. Với đề có nghe, hãy nghe hội thoại, đối chiếu nhận định và điền thông tin còn thiếu.
+
+## Nói rảnh tay trong 25 bài
 
 Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
 
@@ -61,7 +67,7 @@ Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đ
 
 Thống kê học tập mặc định tắt. Khi bạn đồng ý, máy chủ cộng số lượt theo ngày vào Supabase. Bạn có thể đổi lựa chọn trong Cài đặt. Điểm và tiến trình vẫn được lưu trên thiết bị. Chế độ thời tiết tự động dùng thành phố đã chọn (ban đầu là Hà Nội), không lấy GPS.
 
-Tất cả 411 từ có hình minh họa, gồm 166 ảnh từ Wikimedia Commons và 245 hình vẽ. Xem [tác giả, nguồn và giấy phép ảnh, Lucide và KanjiVG](site/CREDITS20.txt). Hình trang trí từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
+Trong 411 mục từ, 227 mục dùng ảnh Wikimedia Commons. Các từ khó diễn tả bằng một hình được học kèm nghĩa. Xem [tác giả, nguồn và giấy phép ảnh, Lucide và KanjiVG](site/CREDITS20.txt). Hình trang trí từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
 
 
 <details>
@@ -98,7 +104,7 @@ Kotanori N5 có **25 bài học** với giải thích bằng tiếng Việt, ch�
 | Hoạt động | Nội dung | Mốc đạt |
 | --- | --- | --- |
 | Học theo bài | Từ vựng, ngữ pháp, nghe, nói | 70% mỗi lượt |
-| Kiểm tra một bài | Đề trộn trong 25 phút | 60% để công nhận cả bài |
+| Kiểm tra một bài | Đề viết 10 phút hoặc đề có nghe 25 phút | 60% để công nhận cả bài |
 | Kamatsu | 6 đề theo cụm bài, 40 ý trong 45 phút | 80% |
 | Cuối kỳ 1 và 2 | Bài 1–13 và Bài 1–25, 40 ý trong 60 phút | 80% |
 
@@ -118,7 +124,7 @@ Tiến độ nằm trong trình duyệt trên thiết bị bạn đang dùng. H�
 
 ## Góp ý cho Kotanori
 
-Nếu bạn thấy một câu chưa tự nhiên hoặc nghe thấy cách đọc khác với furigana, hãy [gửi góp ý kèm số bài](https://github.com/AnVITdev/mochi-n5/issues/new?template=feedback.yml). Nếu Kotanori giúp bạn học đều hơn, hãy **bấm Star ⭐** ở đầu trang để lưu dự án và giúp người học khác tìm thấy nó.
+Chọn **Góp ý** ở cuối phiếu bài tập, trong [Hồ sơ](https://mochi-n5-study.vercel.app/profile.html) hoặc Cài đặt. Hãy ghi rõ câu nào cần sửa và lý do. Không gửi thông tin cá nhân hay liên kết. Supabase lưu nội dung, bài, loại góp ý, thời điểm gửi và mã chống spam thay đổi mỗi ngày. Góp ý độc lập với tùy chọn thống kê học tập.
 
 <details>
 <summary>English · About Kotanori N5</summary>
