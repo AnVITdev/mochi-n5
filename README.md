@@ -67,7 +67,7 @@ Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đ
 
 Thống kê học tập mặc định tắt. Khi bạn đồng ý, máy chủ cộng số lượt theo ngày vào Supabase. Bạn có thể đổi lựa chọn trong Cài đặt. Điểm và tiến trình vẫn được lưu trên thiết bị. Chế độ thời tiết tự động dùng thành phố đã chọn (ban đầu là Hà Nội), không lấy GPS.
 
-Trong 411 mục từ, 227 mục dùng ảnh Wikimedia Commons. Các từ khó diễn tả bằng một hình được học kèm nghĩa. Xem [tác giả, nguồn và giấy phép ảnh, Lucide và KanjiVG](site/CREDITS20.txt). Hình trang trí từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
+Cả 411 mục từ đều có ảnh Wikimedia Commons. Chạm ảnh trong danh sách từ để xem lớn và đọc gợi ý. Các từ khó diễn tả bằng một hình được học kèm nghĩa. Xem [tác giả, nguồn và giấy phép ảnh, Lucide và KanjiVG](site/CREDITS20.txt). Hình trang trí từ [OpenMoji](https://openmoji.org/) theo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dữ liệu thời tiết từ [Open-Meteo](https://open-meteo.com/). Tiêu đề từ [NHK](https://www3.nhk.or.jp/news/) và cách đọc tạo bằng [Kuromoji.js](https://github.com/takuyaa/kuromoji.js).
 
 
 <details>
