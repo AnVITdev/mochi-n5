@@ -14,11 +14,11 @@
 
 Vào [Speak](https://mochi-n5-study.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
 
-- Chọn **Việt → Nhật** hoặc **Nhật → Việt**. Nghe ba từ, đợi mic mở rồi nói liền ba đáp án theo thứ tự. Chọn **Cả bài** để luyện lần lượt các nhóm cùng chủ đề.
+- Chọn **Việt → Nhật** hoặc **Nhật → Việt**. Nghe ba từ, đợi mic mở và dịch theo thứ tự. Khi trả lời bằng tiếng Nhật với ReazonSpeech, nghỉ khoảng nửa giây giữa các từ để máy tách rõ từng tiếng. Với tiếng Việt, nói liền mạch. Chọn **Cả bài** để luyện lần lượt các nhóm cùng chủ đề.
 - **B · Mẫu câu** cho bạn nghe đề rồi biến đổi câu. **C · Đối thoại** đưa bạn vào một tình huống ngắn. **B + C** trộn sáu câu của bài. Bộ luyện có 150 câu tự soạn, gợi ý bằng lời và câu trả lời mẫu.
-- Sau khi bạn ngừng nói, app so khớp câu, đọc mẫu và tự mở mic ở câu tiếp theo. Lượt chưa khớp được hỏi lại một lần. Không cần tải Qwen. Bạn có thể tạm dừng, chuyển sang nhập chữ khi máy chưa nghe rõ hoặc kết thúc bất cứ lúc nào.
+- Sau khi bạn ngừng nói, app so khớp câu, đọc mẫu và tự mở mic ở câu tiếp theo. Lượt chưa khớp được hỏi lại một lần. Khi máy chép sai, bấm **Bản thu** để tạm dừng và nghe lại giọng mình, sau đó chọn **Nói lại** để thu lại ngay. Không cần tải Qwen. Bạn có thể tạm dừng, chuyển sang nhập chữ khi máy chưa nghe rõ hoặc kết thúc bất cứ lúc nào.
 
-Trình duyệt có gói giọng phù hợp trên máy thì dùng ngay. Với câu trả lời tiếng Việt, bạn cũng có thể chọn tải Zipformer khoảng 77 MB từ Hugging Face nếu thiết bị chưa hỗ trợ. [Nguồn và giấy phép](site/asr/NOTICE.txt). Điểm so với câu mẫu chỉ là gợi ý ôn tập, một cách trả lời khác vẫn có thể đúng.
+Trình duyệt có gói giọng phù hợp trên máy thì dùng ngay. Với câu trả lời tiếng Việt, bạn cũng có thể chọn tải Zipformer khoảng 77 MB từ Hugging Face nếu thiết bị chưa hỗ trợ. [Nguồn và giấy phép](site/asr/NOTICE.txt). Điểm cho biết mức khớp với mẫu. Từ ngắn tiếng Việt dễ bị nghe nhầm. Khi chưa có lời chép cuối từ gói của trình duyệt, bạn có thể chọn **Sửa bản tạm** rồi chủ động xác nhận.
 
 ## Nghe thử chính giọng mình với bản 2.1
 
