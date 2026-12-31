@@ -16,6 +16,12 @@
 
 Trong phần ngữ pháp, chạm từng từ để điền vào các ô đánh số theo thứ tự. Những từ in sẵn giúp xác định vị trí các phần còn lại. Với đề có nghe, hãy nghe hội thoại, đối chiếu nhận định và điền thông tin còn thiếu.
 
+## Điểm luyện nói
+
+Trong bài nói theo mẫu, bạn đạt mục tiêu từ **75/100**. Khi chọn **So với mẫu**, ứng dụng so âm thanh, thời lượng và khoảng nghỉ. Lượt đọc khớp trình tự mẫu hơn bản đảo ngược và có điểm nhịp từ 35 được hỗ trợ tối đa 17 điểm. Ví dụ, 58 điểm gốc có thể thành 75. Phần hỗ trợ giảm dần khi bạn tiến gần 100.
+
+Với **Kiểm tra lời**, máy đối chiếu bản chép với cách đọc mẫu và hỗ trợ tối đa 12 điểm. Hãy xem phần máy nghe được và luyện lại cụm còn lệch. Điểm luyện tập không đo trọng âm. Bài rảnh tay B/C có mục tiêu riêng.
+
 ## Nói rảnh tay trong 25 bài
 
 Vào [Speak](https://nihongoniva.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
