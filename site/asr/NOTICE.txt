@@ -253,9 +253,6 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-Vietnamese Zipformer model (downloaded separately by choice), Apache-2.0
-https://huggingface.co/zzasdf/viet_iter3_pseudo_label
-https://huggingface.co/csukuangfj/sherpa-onnx-zipformer-vi-int8-2025-04-20
 Vietnamese prompt recordings synthesized locally with Piper vi_VN-vais1000-medium.
 https://huggingface.co/rhasspy/piper-voices/blob/main/vi/vi_VN/vais1000/medium/MODEL_CARD
 Training data credit: VAIS 1000 Vietnamese speech synthesis corpus, CC BY 4.0
