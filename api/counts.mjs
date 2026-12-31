@@ -1,1 +1,48 @@
-const c=new Set(["optin","d1","d7","start","complete"]);async function h(s,o){o.setHeader("Cache-Control","no-store");const e=n=>o.status(n).end();if(s.method!=="POST")return e(405);if(s.headers.origin!=="https://mochi-n5-study.vercel.app"||s.headers["sec-fetch-site"]!=="same-origin")return e(403);if(s.headers["content-type"]!=="application/json"||Number(s.headers["content-length"])>90)return e(400);const r=s.body;if(!r||Object.keys(r).length!==1||!Array.isArray(r.events))return e(400);const t=r.events;if(!t.length||t.length>3||new Set(t).size!==t.length||!t.every(n=>c.has(n))||t.filter(n=>!["start","complete"].includes(n)).length>1)return e(400);const a=process.env.MOCHI_COUNTS_URL,i=process.env.MOCHI_COUNTS_PUBLISHABLE;if(!/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(a)||!i?.startsWith("sb_publishable_"))return e(503);try{const n=await fetch(a+"/rest/v1/rpc/count_mochi",{method:"POST",headers:{"Content-Type":"application/json",apikey:i},body:JSON.stringify({events:t}),signal:AbortSignal.timeout(3500),redirect:"error"});return e(n.ok?204:503)}catch{return e(503)}}export{h as default};
+// This proxy does not forward visitor headers, IP addresses, cookies or arbitrary fields.
+const allowed = new Set(["optin", "d1", "d7", "start", "complete"]);
+export default async function handler(req, res) {
+  res.setHeader("Cache-Control", "no-store");
+  const end = (code) => res.status(code).end();
+  if (req.method !== "POST") return end(405);
+  if (
+    !["https://nihongoniva.vercel.app","https://mochi-n5-study.vercel.app"].includes(req.headers.origin) ||
+    req.headers["sec-fetch-site"] !== "same-origin"
+  )
+    return end(403);
+  if (
+    req.headers["content-type"] !== "application/json" ||
+    Number(req.headers["content-length"]) > 90
+  )
+    return end(400);
+  const body = req.body;
+  if (!body || Object.keys(body).length !== 1 || !Array.isArray(body.events))
+    return end(400);
+  const events = body.events;
+  if (
+    !events.length ||
+    events.length > 3 ||
+    new Set(events).size !== events.length ||
+    !events.every((e) => allowed.has(e)) ||
+    events.filter((e) => !["start", "complete"].includes(e)).length > 1
+  )
+    return end(400);
+  const url = process.env.MOCHI_COUNTS_URL,
+    key = process.env.MOCHI_COUNTS_PUBLISHABLE;
+  if (
+    !/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(url) ||
+    !key?.startsWith("sb_publishable_")
+  )
+    return end(503);
+  try {
+    const result = await fetch(url + "/rest/v1/rpc/count_mochi", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: key },
+      body: JSON.stringify({ events }),
+      signal: AbortSignal.timeout(3500),
+      redirect: "error",
+    });
+    return end(result.ok ? 204 : 503);
+  } catch {
+    return end(503);
+  }
+}

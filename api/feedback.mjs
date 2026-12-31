@@ -40,7 +40,7 @@ export default async function handler(req, res) {
   if (req.method !== "POST") return end(405);
   const h = req.headers;
   if (
-    h.origin !== "https://mochi-n5-study.vercel.app" ||
+    !["https://nihongoniva.vercel.app","https://mochi-n5-study.vercel.app"].includes(h.origin) ||
     h["sec-fetch-site"] !== "same-origin"
   )
     return end(403);

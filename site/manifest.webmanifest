@@ -1,5 +1,5 @@
 {
- "id":"/", "name":"Kotanori N5 · Học tiếng Nhật", "short_name":"Kotanori N5", "lang":"vi",
+ "id":"/", "name":"NihongoNiva · Học tiếng Nhật", "short_name":"NihongoNiva", "lang":"vi",
  "start_url":"/learn.html","shortcuts":[{"name":"Speak · Luyện nói","url":"/speak.html"}], "scope":"/", "display":"standalone", "theme_color":"#ffffff","background_color":"#f5f9fa",
  "icons":[{"src":"/icon-192.png","type":"image/png","sizes":"192x192"},{"src":"/icon-512.png","type":"image/png","sizes":"512x512","purpose":"any maskable"}]
 }
