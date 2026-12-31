@@ -474,3 +474,15 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 Strokes derived from KanjiVG by Ulrich Apel, CC BY-SA 3.0. Paths extracted and displayed with custom colors. https://kanjivg.tagaini.net/ https://creativecommons.org/licenses/by-sa/3.0/
+
+Openclipart · CC0 · https://openclipart.org/detail/19324
+
+Openclipart · CC0 · https://openclipart.org/detail/77431
+
+Openclipart · CC0 · https://openclipart.org/detail/189614
+
+Openclipart · CC0 · https://openclipart.org/detail/189550
+
+Openclipart · CC0 · https://openclipart.org/detail/3366
+
+Openclipart · CC0 · https://openclipart.org/detail/266298
