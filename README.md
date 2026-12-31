@@ -10,6 +10,12 @@
 
 **Bạn nghe thấy はし. Người nói đang nhắc đến đôi đũa 箸 hay cây cầu 橋?** [Nghe bản thu thứ nhất](https://nihongoniva.vercel.app/audio/7-5.mp3) rồi [nghe bản thứ hai](https://nihongoniva.vercel.app/audio/23-4.mp3). Thử chú ý xem âm nào cao hơn.
 
+## Chọn ngôn ngữ và gia sư
+
+Lần đầu mở trang, bạn sẽ thấy câu hỏi **What’s your native language?** Chọn English, Tiếng Việt, Español hoặc Português. Hai gói sau cần tải một lần. Bạn có thể đổi lại trong Cài đặt.
+
+Bấm **Gắn AI** ở đầu trang để lưu cấu hình. Khi vào **Nói → Gọi gia sư**, hộp xác nhận tự chọn Gemini, Groq, OpenRouter hoặc máy chủ bạn đã lưu trong cùng trình duyệt. Kiểm tra tên dịch vụ trước khi gọi. Bạn vẫn có thể chuyển sang Qwen. Nếu trình duyệt trong Messenger không hỗ trợ mic, hãy mở trang bằng Chrome hoặc Safari. Mỗi trình duyệt có kho tiến độ và cấu hình riêng.
+
 ## Luyện nói và làm bài
 
 Ở [Lộ trình](https://nihongoniva.vercel.app/learn.html), chọn **Nói → So với mẫu** để thu âm và xem điểm về âm thanh, nhịp và độ dài. Sau khi tải mẫu, bạn có thể thu và chấm ngay trên máy khi mất mạng. Điểm chỉ để tham khảo. Chọn **Kiểm tra lời** nếu muốn đối chiếu từng từ qua gói nhận giọng.
@@ -24,7 +30,7 @@ Với **Kiểm tra lời**, máy đối chiếu bản chép với cách đọc m
 
 ## Nói rảnh tay trong 25 bài
 
-Vào [Speak](https://nihongoniva.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
+Vào [Nói](https://nihongoniva.vercel.app/speak.html) → **Nói rảnh tay**. Chọn bài đã mở, đeo tai nghe và nhấn **Bắt đầu rảnh tay**.
 
 - Chọn **Việt → Nhật** hoặc **Nhật → Việt**. Nghe ba từ, đợi mic mở và dịch theo thứ tự. Khi trả lời bằng tiếng Nhật với ReazonSpeech, nghỉ khoảng nửa giây giữa các từ để máy tách rõ từng tiếng. Với tiếng Việt, nói liền mạch. Chọn **Cả bài** để luyện lần lượt các nhóm cùng chủ đề.
 - **B · Mẫu câu** cho bạn nghe đề rồi biến đổi câu. **C · Đối thoại** đưa bạn vào một tình huống ngắn. **B + C** trộn sáu câu của bài. Bộ luyện có 150 câu tự soạn, gợi ý bằng lời và câu trả lời mẫu.
@@ -34,10 +40,10 @@ Trình duyệt có gói giọng phù hợp trên máy thì dùng ngay. Với câ
 
 ## Nghe thử chính giọng mình với bản 2.1
 
-Mở [Speak → Nhận giọng Nhật](https://nihongoniva.vercel.app/speak.html), nghe mẫu **私は学生です** rồi bấm **Thu thử**. Bạn có thể nghe lại giọng mình và đối chiếu với phần máy nghe được ngay trên thiết bị. Nếu máy chưa nhận đủ câu, app sẽ để bạn thử lại.
+Mở [Nói → Nhận giọng nói tự động](https://nihongoniva.vercel.app/speak.html), nghe mẫu **私は学生です** rồi bấm **Thu thử**. Bạn có thể nghe lại giọng mình và đối chiếu với phần máy nghe được ngay trên thiết bị. Nếu máy chưa nhận đủ câu, app sẽ để bạn thử lại.
 
 - Có sẵn gói tiếng Nhật cục bộ của trình duyệt thì có thể dùng ngay. Bạn không cần Qwen để luyện câu mẫu.
-- Nếu máy hay nghe sai, thử **ReazonSpeech**. Gói tiếng Nhật khoảng 160 MB tải khi bạn chọn. Bộ chạy khoảng 17 MB được nạp khi dùng. Có thể xóa mô hình trong Speak. [Thông tin và giấy phép](site/asr/NOTICE.txt).
+- Nếu máy hay nghe sai, thử **ReazonSpeech**. Gói tiếng Nhật khoảng 160 MB tải khi bạn chọn. Bộ chạy khoảng 17 MB được nạp khi dùng. Có thể xóa mô hình trong mục Nói. [Thông tin và giấy phép](site/asr/NOTICE.txt).
 - Qwen cho hội thoại tự do có lựa chọn tiếng Nhật, tiếng mẹ đẻ trong hồ sơ và tiếng Anh. Các mẫu câu soạn sẵn có nhãn riêng. Không cần gửi bản thu lên máy chủ NihongoNiva.
 
 ## Các phần học
@@ -46,14 +52,14 @@ NihongoNiva là tên mới của Mochi N5. Địa chỉ web cũ vẫn hoạt đ�
 
 - [Thi thử](https://nihongoniva.vercel.app/exam.html) có thêm 3 đề tự soạn, tổng cộng 6 đề 90 phút. Mỗi đề có 43 câu viết và 24 câu nghe.
 
-- Bắt đầu ở **Bài 0** để học Hiragana và Katakana, chọn ngôn ngữ và bật romaji nếu cần.
+- Bắt đầu ở **Bài 0** để học Hiragana và Katakana, bật romaji nếu cần.
 - Mở [Kanji](https://nihongoniva.vercel.app/kanji.html) để tập viết theo nét mẫu trong 20 unit của Minna (220 chữ) hoặc chuyển sang giáo trình 118 chữ. Có thể chọn một chữ, một unit hoặc bộ 12 chữ.
 - Ghép cặp, chọn từ theo tranh và luyện lại những câu sai. Vào Hồ sơ để đặt mục tiêu viết đúng 5, 10 hoặc 15 từ mỗi ngày và xem 17 thành tích.
 - [Đọc hiểu](https://nihongoniva.vercel.app/review.html) có 6 bài với 18 câu và lời giải sau khi nộp. Tab Tin NHK mở bài gốc trên NHK.
-- Thử [Speak](https://nihongoniva.vercel.app/speak.html) để so lời nhận dạng trên máy với mẫu. Điểm 0–100 phản ánh mức khớp lời, chưa đo ngữ điệu.
+- Thử [Nói](https://nihongoniva.vercel.app/speak.html) để so lời nhận dạng trên máy với mẫu. Điểm 0–100 phản ánh mức khớp lời, chưa đo ngữ điệu.
 
 
-Lộ trình mở thẳng vào các bài học, với cảnh Nhật Bản thay đổi theo mùa. Mở **Ôn tập** để chọn thành phố, đổi cảnh hoặc tắt hiệu ứng. Vào **Hồ sơ** để đặt mục tiêu trong ngày.
+Cảnh Nhật Bản theo mùa nằm phía sau bài học. Mở **Ôn tập** để chọn thành phố, đổi cảnh hoặc tắt hiệu ứng. Vào **Hồ sơ** để đặt mục tiêu trong ngày.
 
 **Học theo nhóm** gồm 3–8 từ cùng chủ đề. Mỗi lần chỉ hiện một câu. Xem đáp án sau mỗi lượt, ôn lại từ sai sau vài câu và xem nhóm đến hạn ở Ôn tập. Minitest và đề thi vẫn chấm sau khi nộp.
 
@@ -99,7 +105,7 @@ NihongoNiva có **25 bài học** với giải thích bằng tiếng Việt, ch�
 
 - **Mới bắt đầu** → Vào [Bài 01](https://nihongoniva.vercel.app/learn.html), học cách giới thiệu bản thân rồi thử gõ わたし bằng bàn phím Nhật tích hợp.
 - **Đã học đến Bài 10** → Chọn Bài 11 và làm bài kiểm tra mở khóa. Đạt 12/20 câu từ Bài 1–10 là có thể học tiếp.
-- **Muốn nghe rõ từng âm** → Vào [Speak](https://nihongoniva.vercel.app/speak.html), chọn **Luyện theo bài → Nói theo bản thu**. Nghe chậm ở 0,75× rồi thử nói lại ở 1×. Bạn có thể thu giọng mình để đối chiếu.
+- **Muốn nghe rõ từng âm** → Vào [Nói](https://nihongoniva.vercel.app/speak.html), chọn **Luyện theo bài → Nói theo bản thu**. Nghe chậm ở 0,75× rồi thử nói lại ở 1×. Bạn có thể thu giọng mình để đối chiếu.
 - **Sắp thi** → Chọn [một trong sáu đề N5](https://nihongoniva.vercel.app/exam.html). Mỗi đề có 67 câu, gồm từ vựng, ngữ pháp, đọc và nghe. Đề tự biên soạn để luyện tập, không phải đề thi chính thức.
 
 <details>
@@ -120,9 +126,9 @@ Bạn có thể sửa đáp án trước khi nộp. Đồng hồ của đề thi
 
 ## Trước khi bật mic
 
-Bạn có thể học và luyện theo **14 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
+Bạn có thể học và luyện theo **14 tình huống** có sẵn mà không cần cài mô hình AI. Trò chuyện tự do với Qwen là tùy chọn. Để chạy Qwen trên web, bạn cần chọn tệp GGUF khoảng 1,12 GB, máy đủ RAM và giọng Nhật ngoại tuyến để nghe trả lời. Mỗi cuộc gọi đều cần xác nhận.
 
-**Đã tải Qwen?** Vào [Speak](https://nihongoniva.vercel.app/speak.html) → Gọi gia sư → Qwen. Chọn tệp `qwen2.5-1.5b-instruct-q4_k_m.gguf` trong Downloads. Trình duyệt hỗ trợ có thể nhớ liên kết đến tệp. Nếu được hỏi lại quyền đọc, hãy chọn tệp cũ. Với máy chủ AI cục bộ, mở thẳng tab **Custom API** trong hộp xác nhận.
+**Đã tải Qwen?** Vào [Nói](https://nihongoniva.vercel.app/speak.html) → Gọi gia sư → Qwen. Chọn tệp `qwen2.5-1.5b-instruct-q4_k_m.gguf` trong Downloads. Trình duyệt hỗ trợ có thể nhớ liên kết đến tệp. Nếu được hỏi lại quyền đọc, hãy chọn tệp cũ. Muốn đổi máy chủ, bấm **Đổi cấu hình AI** trong hộp xác nhận.
 
 **Đặt nhịp học của riêng bạn** bằng cách chọn mục tiêu viết đúng 5, 10 hoặc 15 từ mỗi ngày ở Hồ sơ. Xem biểu đồ 7 ngày và số ngày hoàn thành lượt luyện trong [Hồ sơ](https://nihongoniva.vercel.app/profile.html). Mục quyền riêng tư nằm trong Cài đặt.
 
